@@ -3501,6 +3501,7 @@ input[type="button"].btn-block {
   padding: 0.25rem 0.75rem;
   font-size: 1.25rem;
   line-height: 1;
+  color: white;
   background-color: transparent;
   border: 1px solid transparent;
   border-radius: 0.25rem; }
@@ -3513,6 +3514,7 @@ input[type="button"].btn-block {
   height: 1.5em;
   vertical-align: middle;
   content: "";
+  color: white;
   background: no-repeat center center;
   background-size: 100% 100%; }
 
@@ -8290,7 +8292,7 @@ h1, h2, h3, h4, h5,
     letter-spacing: .1em; }
     .ftco-navbar-light .navbar-toggler:hover, .ftco-navbar-light .navbar-toggler:focus {
       text-decoration: none;
-      color: #ffbd39;
+      color: white;
       outline: none !important; }
   .ftco-navbar-light.scrolled {
     position: fixed;
@@ -8338,7 +8340,7 @@ h1, h2, h3, h4, h5,
         margin-left: 0 !important; } }
     .ftco-navbar-light.scrolled .navbar-toggler {
       border: none;
-      color: rgba(0, 0, 0, 0.5) !important;
+      color: white;
       border-color: rgba(0, 0, 0, 0.5) !important;
       cursor: pointer;
       text-transform: uppercase;
@@ -9695,6 +9697,13 @@ textarea.form-control {
   background: #fff;
   border-radius: 10px;
 }
+.swiper-button-next{
+  color: #ffbd39;
+}
+.swiper-button-prev{
+color: #ffbd39;
+}
+
 html, body {
   overflow-x: hidden;
 }
@@ -9708,4 +9717,28 @@ html, body {
 .project-links a {
   border-radius: 20px;
   padding: 6px 14px;
+}
+/* Make hamburger menu visible and styled */
+@media (max-width: 991px) {
+    .navbar-toggler {
+        display: inline-block !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+        color: rgba(255, 255, 255, 0.9) !important;
+        z-index: 9999 !important;
+    }
+    
+    .ftco-navbar-light .navbar-toggler {
+        color: rgba(255, 255, 255, 0.9) !important;
+       
+        background-color: transparent;
+        min-width: 80px !important;
+    }
+    
+    /* Fallback hamburger icon */
+    .navbar-toggler::before {
+         content: "";
+        font-size: 1.5rem;
+        color: rgba(255, 255, 255, 0.9) !important;
+    }
 }

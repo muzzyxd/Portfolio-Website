@@ -1,0 +1,32 @@
+/* Prevent carousel from blocking scroll */
+.home-slider {
+    pointer-events: none;
+}
+
+/* Allow interactions with content inside slides */
+.home-slider .slider-item {
+    pointer-events: auto;
+}
+
+/* For mobile devices only */
+@media (max-width: 991px) {
+    .home-slider {
+        touch-action: pan-y; /* Allow vertical scrolling */
+    }
+}/* Override Owl Carousel blocking styles */
+.hero .home-slider.owl-carousel {
+    display: block !important;
+}
+
+/* Force scrolling enabled */
+html, body {
+    overflow-y: auto !important;
+    -webkit-overflow-scrolling: touch;
+}
+
+/* Mobile-specific fixes */
+@media (max-width: 991px) {
+    .home-slider * {
+        touch-action: pan-y !important;
+    }
+}

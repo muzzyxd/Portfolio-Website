@@ -8,12 +8,6 @@
 	"use strict";
 
 	$(window).stellar({
-    responsive: true,
-    parallaxBackgrounds: true,
-    parallaxElements: true,
-    horizontalScrolling: false,
-    hideDistantElements: false,
-    scrollProperty: 'scroll'
   });
 
 
@@ -38,7 +32,10 @@
 	loader();
 
 	// Scrollax
-   $.Scrollax();
+  if ($(window).width() > 768) {
+    $.Scrollax();
+}
+
 
 
 
@@ -84,29 +81,9 @@
 	
 
 	var carousel = function() {
-		$('.home-slider').owlCarousel({
-	    loop:true,
-	    autoplay: true,
-	    margin:0,
-	    animateOut: 'fadeOut',
-	    animateIn: 'fadeIn',
-	    nav:false,
-	    autoplayHoverPause: false,
-	    items: 1,
-	    navText : ["<span class='ion-md-arrow-back'></span>","<span class='ion-chevron-right'></span>"],
-	    responsive:{
-	      0:{
-	        items:1
-	      },
-	      600:{
-	        items:1
-	      },
-	      1000:{
-	        items:1
-	      }
-	    }
-		});
-	};
+    // Disabled - not needed for single slide
+    // This eliminates touch event conflicts
+};
 	carousel();
 
 	$('nav .dropdown').hover(function(){
